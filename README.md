@@ -1,6 +1,9 @@
 # 🛡️ Insurance Fraud Detection System
 
 A comprehensive machine learning solution for detecting insurance claim fraud with explainable AI capabilities.
+<img width="826" height="556" alt="image" src="https://github.com/user-attachments/assets/cbbd85eb-ed31-492b-a27f-bf68c26c1fea" />
+<img width="829" height="530" alt="image" src="https://github.com/user-attachments/assets/dfd877bf-1ae1-4ca6-aa6c-abc753d4d730" />
+<img width="1210" height="814" alt="image" src="https://github.com/user-attachments/assets/3e0d6860-212a-4f3b-911f-1ef919859b49" />
 
 ## 🌟 Features
 
